@@ -1,0 +1,29 @@
+def calculate_grade(marks):
+    if marks >= 85:
+        return "A"
+    elif marks >= 70:
+        return "B"
+    elif marks >= 60:
+        return "C"
+    elif marks >= 50:
+        return "D"
+    else:
+        return "F"
+
+def calculate_bmi(weight_kg, height_m):
+    bmi = weight_kg / (height_m ** 2)
+    return bmi
+
+def main():
+    # Test the grade calculator
+    print("Grade for 84:", calculate_grade(84))
+    print("Grade for 85:", calculate_grade(85))
+    print("Grade for 49:", calculate_grade(49))
+    print("Grade for 50:", calculate_grade(50))
+
+    # Test the BMI calculator
+    print("BMI:", f"{calculate_bmi(70, 1.75):.2f}")
+
+# Run main() only when this file is executed directly, not when it is imported to some other file.
+if __name__ == "__main__":
+    main()
