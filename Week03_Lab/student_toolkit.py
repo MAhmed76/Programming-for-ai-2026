@@ -1,4 +1,4 @@
-from student_utils import calculate_grade, calculate_average
+from student_utils import calculate_average, calculate_grade
 
 
 def parse_marks(text):

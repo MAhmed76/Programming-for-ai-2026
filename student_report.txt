@@ -1,0 +1,4 @@
+Student Name: Ahmed
+Marks: [78.0, 65.0, 92.0]
+Average Marks: 78.33
+Grade: B

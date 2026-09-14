@@ -1,4 +1,4 @@
-from student_toolkit import parse_marks, generate_summary, save_report
+from student_toolkit import generate_summary, parse_marks, save_report
 
 def main():
     """Run the student analytics application."""
