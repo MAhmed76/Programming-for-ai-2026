@@ -1,6 +1,3 @@
-import json
-from pathlib import Path
-
 class Experiment:
     def __init__(self, experiment_id, model_name, dataset_name, accuracy):
         if not 0 <= accuracy <= 1:
