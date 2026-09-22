@@ -1,0 +1,1 @@
+This folder contains the Week 4 exercises on classes, inheritance, file handling, JSON, exceptions, and experiment tracking. Run each Python file from the course root using `uv run python Week04_Lab/filename.py`.

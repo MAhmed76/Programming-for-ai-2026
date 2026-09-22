@@ -1,0 +1,9 @@
+EXPERIMENT SUMMARY
+
+EXP-001: Logistic Regression, accuracy 0.84
+EXP-002: Decision Tree, accuracy 0.88
+EXP-003: k-Nearest Neighbours, accuracy 0.91
+
+Best experiment: EXP-003
+Model: k-Nearest Neighbours
+Accuracy: 0.91

@@ -1,0 +1,5 @@
+{
+    "model": "kNN",
+    "accuracy": 0.87,
+    "dataset": "student-performance"
+}
