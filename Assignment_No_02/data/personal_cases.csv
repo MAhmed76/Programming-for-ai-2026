@@ -1,0 +1,7 @@
+patient_id,age,heart_rate,department
+P2001,0,30,Gen Med
+P2002,40,missing,CARDIO
+P2003,,90, cardio 
+P2004,unknown,250,General-Med
+P2005,130,110,neurology
+
