@@ -1,0 +1,101 @@
+student_id,name,program,city,attendance,quiz,assignment,midterm,final,admission_date,attendance_imputed,assignment_imputed,midterm_imputed,final_imputed,weighted_score,attendance_status,grade,passed,at_risk,record_source
+1001,Ali Khan,BSAI,Islamabad,85.0,10,78.0,72.0,81.0,2025-01-09,False,False,False,False,77.7,Excellent,B,1,False,provided
+1002,Sara Ahmed,BSAI,Islamabad,85.0,11,88.0,68.0,75.0,2025-09-01,True,False,False,False,75.5,Excellent,B,1,False,provided
+1003,Ahmed Raza,BSAI,Rawalpindi,92.0,14,80.0,72.0,88.0,2025-01-09,False,False,True,False,81.6,Excellent,B,1,False,provided
+1004,Ayesha Noor,BSCS,Rawalpindi,81.0,14,86.0,75.0,90.0,2025-01-09,True,False,False,False,84.7,Satisfactory,B,1,False,provided
+1005,Hamza Ali,BSAI,Islamabad,74.0,9,70.0,52.0,81.0,2025-01-09,False,False,False,True,70.1,Low,C,1,True,provided
+1006,Zainab Malik,BSDS,Rawalpindi,81.0,15,91.0,84.0,93.0,2025-02-09,False,False,False,False,89.9,Satisfactory,A,1,False,provided
+1007,Usman Tariq,BSAI,Islamabad,69.0,10,60.0,48.0,55.0,2025-09-03,False,False,False,False,53.9,Low,D,1,True,provided
+1008,Maryam Iqbal,BSAI,Unknown,88.0,16,89.0,87.0,94.0,2025-03-09,False,False,False,False,90.9,Excellent,A,1,False,provided
+1009,Bilal Ahmed,BSCS,Islamabad,81.0,8,55.0,42.0,49.0,2025-04-09,True,False,False,False,48.1,Satisfactory,F,0,True,provided
+1010,Hira Khan,BSDS,Rawalpindi,79.0,12,80.0,72.0,80.0,2025-04-09,False,True,False,False,77.6,Satisfactory,B,1,False,provided
+1011,Demo Student 011,BSCS,Wah Cantt,56.0,11,65.0,69.0,15.0,2025-09-17,False,False,False,False,41.2,Low,F,0,True,generated_demo
+1012,Demo Student 012,BSDS,Rawalpindi,57.0,9,29.0,44.0,50.0,2025-09-08,False,False,False,False,44.0,Low,F,0,True,generated_demo
+1013,Demo Student 013,BSAI,Rawalpindi,90.0,19,78.0,93.0,95.0,2025-09-08,False,False,False,False,91.0,Excellent,A,1,False,generated_demo
+1014,Demo Student 014,BSAI,Rawalpindi,65.0,11,69.0,39.0,29.0,2025-09-06,False,False,False,False,40.0,Low,F,0,True,generated_demo
+1015,Demo Student 015,BSCySec,Islamabad,59.0,6,39.0,35.0,28.0,2025-09-03,False,False,False,False,32.3,Low,F,0,True,generated_demo
+1016,Demo Student 016,BSAI,Islamabad,79.0,15,99.0,83.0,65.0,2025-09-16,False,False,False,False,77.2,Satisfactory,B,1,False,generated_demo
+1017,Demo Student 017,BSDS,Rawalpindi,49.0,6,40.0,20.0,53.0,2025-09-15,False,False,False,False,40.5,Low,F,0,True,generated_demo
+1018,Demo Student 018,BSCySec,Taxila,70.0,11,55.0,75.0,58.0,2025-09-18,False,False,False,False,62.5,Low,C,1,True,generated_demo
+1019,Demo Student 019,BSDS,Rawalpindi,38.0,4,24.0,52.0,46.0,2025-09-11,False,False,False,False,43.4,Low,F,0,True,generated_demo
+1020,Demo Student 020,BSCS,Wah Cantt,76.0,13,86.0,85.0,74.0,2025-09-20,False,False,False,False,79.7,Satisfactory,B,1,False,generated_demo
+1021,Demo Student 021,BSAI,Wah Cantt,57.0,7,48.0,37.0,29.0,2025-09-17,False,False,False,False,35.2,Low,F,0,True,generated_demo
+1022,Demo Student 022,BSCySec,Rawalpindi,66.0,7,42.0,60.0,37.0,2025-09-14,False,False,False,False,44.9,Low,F,0,True,generated_demo
+1023,Demo Student 023,BSCySec,Taxila,75.0,12,97.0,60.0,63.0,2025-09-10,False,False,False,False,68.9,Satisfactory,C,1,False,generated_demo
+1024,Demo Student 024,BSAI,Islamabad,91.0,14,79.0,44.0,57.0,2025-09-06,False,False,False,False,57.5,Excellent,D,1,True,generated_demo
+1025,Demo Student 025,BSDS,Wah Cantt,77.0,8,57.0,73.0,79.0,2025-09-01,False,False,False,False,72.8,Satisfactory,C,1,False,generated_demo
+1026,Demo Student 026,BSDS,Taxila,61.0,8,36.0,62.0,32.0,2025-09-14,False,False,False,False,41.8,Low,F,0,True,generated_demo
+1027,Demo Student 027,BSDS,Wah Cantt,98.0,14,74.0,84.0,79.0,2025-09-08,False,False,False,False,79.5,Excellent,B,1,False,generated_demo
+1028,Demo Student 028,BSSE,Islamabad,54.0,11,76.0,65.0,15.0,2025-09-21,False,False,False,False,42.2,Low,F,0,True,generated_demo
+1029,Demo Student 029,BSSE,Wah Cantt,76.0,13,55.0,92.0,75.0,2025-09-09,False,False,False,False,76.1,Satisfactory,B,1,False,generated_demo
+1030,Demo Student 030,BSCS,Islamabad,84.0,10,45.0,43.0,26.0,2025-09-14,False,False,False,False,34.9,Satisfactory,F,0,True,generated_demo
+1031,Demo Student 031,BSDS,Islamabad,83.0,13,85.0,64.0,61.0,2025-09-01,False,False,False,False,66.7,Satisfactory,C,1,False,generated_demo
+1032,Demo Student 032,BSAI,Wah Cantt,76.0,12,78.0,61.0,51.0,2025-09-03,False,False,False,False,59.4,Satisfactory,D,1,True,generated_demo
+1033,Demo Student 033,BSAI,Wah Cantt,75.0,13,89.0,75.0,83.0,2025-09-17,False,False,False,False,81.8,Satisfactory,B,1,False,generated_demo
+1034,Demo Student 034,BSCS,Islamabad,79.0,10,98.0,55.0,64.0,2025-09-07,False,False,False,False,68.1,Satisfactory,C,1,False,generated_demo
+1035,Demo Student 035,BSCySec,Rawalpindi,94.0,11,76.0,83.0,45.0,2025-09-07,False,False,False,False,62.6,Excellent,C,1,False,generated_demo
+1036,Demo Student 036,BSCS,Taxila,75.0,11,77.0,43.0,88.0,2025-09-14,False,False,False,False,72.3,Satisfactory,C,1,False,generated_demo
+1037,Demo Student 037,BSAI,Wah Cantt,83.0,7,60.0,62.0,60.0,2025-09-08,False,False,False,False,60.6,Satisfactory,C,1,False,generated_demo
+1038,Demo Student 038,BSAI,Wah Cantt,88.0,11,91.0,56.0,72.0,2025-09-02,False,False,False,False,71.0,Excellent,C,1,False,generated_demo
+1039,Demo Student 039,BSDS,Rawalpindi,85.0,15,69.0,99.0,86.0,2025-09-12,False,False,False,False,86.5,Excellent,A,1,False,generated_demo
+1040,Demo Student 040,BSSE,Wah Cantt,95.0,8,39.0,28.0,49.0,2025-09-19,False,False,False,False,40.7,Excellent,F,0,True,generated_demo
+1041,Demo Student 041,BSCS,Wah Cantt,64.0,12,55.0,74.0,72.0,2025-09-04,False,False,False,False,69.2,Low,C,1,True,generated_demo
+1042,Demo Student 042,BSCS,Taxila,85.0,18,99.0,96.0,58.0,2025-09-18,False,False,False,False,77.6,Excellent,B,1,False,generated_demo
+1043,Demo Student 043,BSAI,Rawalpindi,79.0,9,60.0,72.0,62.0,2025-09-14,False,False,False,False,64.6,Satisfactory,C,1,False,generated_demo
+1044,Demo Student 044,BSAI,Taxila,88.0,11,89.0,53.0,54.0,2025-09-17,False,False,False,False,60.7,Excellent,C,1,False,generated_demo
+1045,Demo Student 045,BSSE,Wah Cantt,71.0,12,82.0,57.0,99.0,2025-09-01,False,False,False,False,83.0,Low,B,1,True,generated_demo
+1046,Demo Student 046,BSDS,Islamabad,70.0,7,69.0,37.0,35.0,2025-09-15,False,False,False,False,42.4,Low,F,0,True,generated_demo
+1047,Demo Student 047,BSDS,Rawalpindi,86.0,12,63.0,85.0,97.0,2025-09-14,False,False,False,False,86.6,Excellent,A,1,False,generated_demo
+1048,Demo Student 048,BSDS,Islamabad,72.0,9,24.0,51.0,30.0,2025-09-07,False,False,False,False,35.1,Low,F,0,True,generated_demo
+1049,Demo Student 049,BSAI,Islamabad,95.0,8,68.0,26.0,21.0,2025-09-15,False,False,False,False,31.9,Excellent,F,0,True,generated_demo
+1050,Demo Student 050,BSCySec,Wah Cantt,75.0,15,86.0,81.0,68.0,2025-09-20,False,False,False,False,75.5,Satisfactory,B,1,False,generated_demo
+1051,Demo Student 051,BSAI,Islamabad,67.0,11,38.0,68.0,22.0,2025-09-04,False,False,False,False,39.0,Low,F,0,True,generated_demo
+1052,Demo Student 052,BSDS,Rawalpindi,63.0,10,15.0,65.0,30.0,2025-09-17,False,False,False,False,37.5,Low,F,0,True,generated_demo
+1053,Demo Student 053,BSCySec,Wah Cantt,75.0,10,83.0,46.0,96.0,2025-09-16,False,False,False,False,78.4,Satisfactory,B,1,False,generated_demo
+1054,Demo Student 054,BSAI,Rawalpindi,70.0,15,83.0,99.0,49.0,2025-09-21,False,False,False,False,70.8,Low,C,1,True,generated_demo
+1055,Demo Student 055,BSCS,Taxila,72.0,10,65.0,63.0,66.0,2025-09-08,False,False,False,False,64.9,Low,C,1,True,generated_demo
+1056,Demo Student 056,BSSE,Taxila,94.0,12,83.0,62.0,80.0,2025-09-05,False,False,False,False,75.2,Excellent,B,1,False,generated_demo
+1057,Demo Student 057,BSDS,Taxila,58.0,10,64.0,69.0,75.0,2025-09-11,False,False,False,False,71.0,Low,C,1,True,generated_demo
+1058,Demo Student 058,BSAI,Wah Cantt,66.0,4,44.0,21.0,22.0,2025-09-03,False,False,False,False,26.1,Low,F,0,True,generated_demo
+1059,Demo Student 059,BSAI,Taxila,85.0,14,68.0,87.0,62.0,2025-09-11,False,False,False,False,70.7,Excellent,C,1,False,generated_demo
+1060,Demo Student 060,BSAI,Islamabad,53.0,10,65.0,37.0,15.0,2025-09-16,False,False,False,False,31.6,Low,F,0,True,generated_demo
+1061,Demo Student 061,BSCS,Wah Cantt,62.0,10,85.0,62.0,66.0,2025-09-20,False,False,False,False,68.6,Low,C,1,True,generated_demo
+1062,Demo Student 062,BSSE,Rawalpindi,78.0,10,72.0,59.0,79.0,2025-09-13,False,False,False,False,71.6,Satisfactory,C,1,False,generated_demo
+1063,Demo Student 063,BSDS,Islamabad,68.0,5,15.0,50.0,49.0,2025-09-02,False,False,False,False,42.5,Low,F,0,True,generated_demo
+1064,Demo Student 064,BSAI,Islamabad,91.0,11,53.0,65.0,70.0,2025-09-15,False,False,False,False,65.1,Excellent,C,1,False,generated_demo
+1065,Demo Student 065,BSCySec,Rawalpindi,99.0,15,99.0,74.0,62.0,2025-09-08,False,False,False,False,73.0,Excellent,C,1,False,generated_demo
+1066,Demo Student 066,BSCySec,Taxila,84.0,11,74.0,70.0,70.0,2025-09-18,False,False,False,False,70.8,Satisfactory,C,1,False,generated_demo
+1067,Demo Student 067,BSCS,Rawalpindi,84.0,10,44.0,65.0,77.0,2025-09-04,False,False,False,False,66.8,Satisfactory,C,1,False,generated_demo
+1068,Demo Student 068,BSCySec,Wah Cantt,48.0,14,75.0,72.0,61.0,2025-09-15,False,False,False,False,67.1,Low,C,1,True,generated_demo
+1069,Demo Student 069,BSSE,Rawalpindi,86.0,8,60.0,45.0,34.0,2025-09-01,False,False,False,False,42.5,Excellent,F,0,True,generated_demo
+1070,Demo Student 070,BSDS,Islamabad,88.0,13,66.0,61.0,56.0,2025-09-01,False,False,False,False,59.5,Excellent,D,1,True,generated_demo
+1071,Demo Student 071,BSDS,Rawalpindi,87.0,13,73.0,57.0,45.0,2025-09-08,False,False,False,False,54.2,Excellent,D,1,True,generated_demo
+1072,Demo Student 072,BSAI,Wah Cantt,80.0,11,68.0,69.0,59.0,2025-09-15,False,False,False,False,63.8,Satisfactory,C,1,False,generated_demo
+1073,Demo Student 073,BSSE,Taxila,72.0,14,65.0,71.0,99.0,2025-09-08,False,False,False,False,83.8,Low,B,1,True,generated_demo
+1074,Demo Student 074,BSCySec,Wah Cantt,84.0,18,90.0,86.0,85.0,2025-09-19,False,False,False,False,86.3,Satisfactory,A,1,False,generated_demo
+1075,Demo Student 075,BSCySec,Islamabad,88.0,11,66.0,35.0,72.0,2025-09-06,False,False,False,False,59.7,Excellent,D,1,True,generated_demo
+1076,Demo Student 076,BSDS,Rawalpindi,77.0,15,94.0,85.0,52.0,2025-09-17,False,False,False,False,70.3,Satisfactory,C,1,False,generated_demo
+1077,Demo Student 077,BSDS,Rawalpindi,94.0,6,39.0,37.0,26.0,2025-09-16,False,False,False,False,31.9,Excellent,F,0,True,generated_demo
+1078,Demo Student 078,BSCySec,Islamabad,65.0,11,74.0,43.0,73.0,2025-09-18,False,False,False,False,64.2,Low,C,1,True,generated_demo
+1079,Demo Student 079,BSAI,Wah Cantt,99.0,11,55.0,65.0,93.0,2025-09-05,False,False,False,False,77.0,Excellent,B,1,False,generated_demo
+1080,Demo Student 080,BSSE,Islamabad,83.0,11,65.0,74.0,74.0,2025-09-05,False,False,False,False,72.2,Satisfactory,C,1,False,generated_demo
+1081,Demo Student 081,BSDS,Wah Cantt,77.0,9,44.0,56.0,32.0,2025-09-17,False,False,False,False,41.6,Satisfactory,F,0,True,generated_demo
+1082,Demo Student 082,BSAI,Rawalpindi,79.0,9,54.0,41.0,30.0,2025-09-19,False,False,False,False,38.1,Satisfactory,F,0,True,generated_demo
+1083,Demo Student 083,BSCS,Taxila,81.0,11,77.0,48.0,46.0,2025-09-17,False,False,False,False,52.8,Satisfactory,D,1,True,generated_demo
+1084,Demo Student 084,BSAI,Taxila,61.0,5,43.0,35.0,39.0,2025-09-07,False,False,False,False,38.6,Low,F,0,True,generated_demo
+1085,Demo Student 085,BSCS,Wah Cantt,73.0,4,37.0,48.0,84.0,2025-09-05,False,False,False,False,63.8,Low,C,1,True,generated_demo
+1086,Demo Student 086,BSAI,Wah Cantt,91.0,13,73.0,61.0,82.0,2025-09-19,False,False,False,False,73.9,Excellent,C,1,False,generated_demo
+1087,Demo Student 087,BSDS,Wah Cantt,99.0,14,81.0,51.0,95.0,2025-09-16,False,False,False,False,79.0,Excellent,B,1,False,generated_demo
+1088,Demo Student 088,BSAI,Wah Cantt,65.0,9,35.0,72.0,52.0,2025-09-02,False,False,False,False,54.6,Low,D,1,True,generated_demo
+1089,Demo Student 089,BSCySec,Taxila,57.0,6,23.0,65.0,48.0,2025-09-21,False,False,False,False,48.1,Low,F,0,True,generated_demo
+1090,Demo Student 090,BSAI,Rawalpindi,77.0,12,73.0,81.0,45.0,2025-09-04,False,False,False,False,61.4,Satisfactory,C,1,False,generated_demo
+1091,Demo Student 091,BSDS,Wah Cantt,79.0,10,81.0,63.0,45.0,2025-09-16,False,False,False,False,57.6,Satisfactory,D,1,True,generated_demo
+1092,Demo Student 092,BSAI,Rawalpindi,69.0,9,57.0,72.0,58.0,2025-09-17,False,False,False,False,62.0,Low,C,1,True,generated_demo
+1093,Demo Student 093,BSDS,Islamabad,86.0,12,84.0,34.0,37.0,2025-09-04,False,False,False,False,45.5,Excellent,F,0,True,generated_demo
+1094,Demo Student 094,BSSE,Wah Cantt,73.0,13,83.0,52.0,94.0,2025-09-20,False,False,False,False,79.2,Low,B,1,True,generated_demo
+1095,Demo Student 095,BSAI,Wah Cantt,75.0,15,77.0,95.0,85.0,2025-09-20,False,False,False,False,86.4,Satisfactory,A,1,False,generated_demo
+1096,Demo Student 096,BSDS,Wah Cantt,86.0,12,72.0,76.0,59.0,2025-09-02,False,False,False,False,66.7,Excellent,C,1,False,generated_demo
+1097,Demo Student 097,BSAI,Wah Cantt,75.0,12,90.0,59.0,65.0,2025-09-16,False,False,False,False,68.2,Satisfactory,C,1,False,generated_demo
+1098,Demo Student 098,BSAI,Wah Cantt,50.0,7,41.0,43.0,42.0,2025-09-19,False,False,False,False,42.1,Low,F,0,True,generated_demo
+1099,Demo Student 099,BSCS,Wah Cantt,84.0,7,45.0,59.0,88.0,2025-09-04,False,False,False,False,70.7,Satisfactory,C,1,False,generated_demo
+1100,Demo Student 100,BSAI,Taxila,59.0,6,43.0,29.0,65.0,2025-09-21,False,False,False,False,49.8,Low,F,0,True,generated_demo
